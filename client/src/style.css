@@ -1,0 +1,12 @@
+:root { font-family: system-ui, sans-serif; color: #1c2330; background: #f5f6f8; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px; }
+h1 { font-size: 1.5rem; }
+.card { background: #fff; border: 1px solid #dde1e8; border-radius: 10px; padding: 16px; margin: 12px 0; }
+input, textarea, select { display: block; box-sizing: border-box; width: 100%; font: inherit; padding: 8px; margin: 6px 0; border: 1px solid #c5ccd6; border-radius: 6px; }
+button { font: inherit; padding: 8px 14px; margin: 4px 6px 4px 0; border: 1px solid #2f54c4; border-radius: 6px; background: #2f54c4; color: #fff; cursor: pointer; }
+button.plain { background: #fff; color: #2f54c4; }
+.badge { font-size: .8rem; padding: 2px 8px; border-radius: 99px; background: #eceef2; }
+.approved { background: #dcf3e3; color: #14622f; }
+.rejected { background: #fbe1e1; color: #8c1d1d; }
+.error { color: #a11; }
+a { color: #2f54c4; }
